@@ -1,0 +1,1 @@
+**Sift — a quiet inbox** · [Repository](https://github.com/ZeroiJ/sift) · [Build Plan](https://github.com/ZeroiJ/sift/blob/main/BUILD_PLAN.md) · [Changelog](https://github.com/ZeroiJ/sift/blob/main/CHANGELOG.md)
